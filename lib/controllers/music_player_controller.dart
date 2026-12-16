@@ -95,6 +95,7 @@ class MusicPlayerController extends ChangeNotifier {
         config: const AudioServiceConfig(
           androidNotificationChannelId: 'com.mayachat.app.music.channel',
           androidNotificationChannelName: 'Spotify Music Playback',
+          androidNotificationIcon: 'drawable/ic_stat_spotify',
           // Stay in the foreground while paused (and between tracks), otherwise
           // Android can drop the lock screen controls or block the next track.
           androidNotificationOngoing: false,
